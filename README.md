@@ -1,27 +1,42 @@
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Oleg Gaponov: Native macOS utilities and AI-agent systems">
+  <img src="assets/profile-banner.svg" alt="Oleg Gaponov (@LookForExcuses)" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://t.me/aidevsecopsbot"><strong>Telegram (@aidevsecopsbot)</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://x.com/ViceBuilder"><strong>X (@ViceBuilder)</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://www.youtube.com/@SynapseAIBlog"><strong>YouTube (SYNAPSE // AI &amp; Web3)</strong></a>
+  <a href="https://t.me/aidevsecopsbot"><img src="https://img.shields.io/badge/Telegram-@aidevsecopsbot-38BDF8?style=flat-square&logo=telegram&logoColor=white&labelColor=0D1117" alt="Telegram"></a>
+  <a href="https://x.com/ViceBuilder"><img src="https://img.shields.io/badge/X_(Twitter)-@ViceBuilder-F8FAFC?style=flat-square&logo=x&logoColor=white&labelColor=0D1117" alt="X @ViceBuilder"></a>
+  <a href="https://www.youtube.com/@SynapseAIBlog"><img src="https://img.shields.io/badge/YouTube-SYNAPSE_//_AI_%26_Web3-EF4444?style=flat-square&logo=youtube&logoColor=white&labelColor=0D1117" alt="YouTube SYNAPSE // AI & Web3"></a>
+  <a href="https://snowtop-chi.vercel.app"><img src="https://img.shields.io/badge/Snowtop-Live_Playground-56C2FF?style=flat-square&labelColor=0D1117" alt="Snowtop Playground"></a>
+  <a href="https://mynotch.vercel.app"><img src="https://img.shields.io/badge/MyNotch-Live_Demo-34D399?style=flat-square&labelColor=0D1117" alt="MyNotch Demo"></a>
 </p>
 
 ---
 
-### Shipped Projects
+### Shipped Open Source
 
-| Project | Stack | What it does |
-| :--- | :--- | :--- |
-| **[MyNotch](https://github.com/LookForExcuses/mynotch)**<br><a href="https://mynotch.vercel.app">mynotch.vercel.app</a> | `Swift` `SwiftUI` `AppKit` | Dynamic Island for the MacBook hardware notch: album-tinted sound waveform in iPhone 16 Pro Max style, AirPods &amp; Apple Watch battery levels, Calendar meetings, Pomodoro timer, and a local CLI (`AGENTS.md`) so AI agents can track subscriptions. |
-| **[Snowtop](https://github.com/LookForExcuses/snowtop)**<br><a href="https://snowtop-chi.vercel.app">snowtop-chi.vercel.app</a> | `Swift` `AppKit` | Lightweight macOS menu-bar app that renders falling snow settling and piling up along the top edges of open application windows. |
-| **[zakupki-agent](https://github.com/LookForExcuses/zakupki-agent)** | `Python` `Telegram` | Local public-procurement research agent: collects tender documents, extracts structured summaries with source citations, and delivers digests to Telegram. |
+<p align="center">
+  <a href="https://github.com/LookForExcuses/snowtop"><img src="assets/card-snowtop.svg" alt="Snowtop for macOS" width="49%"></a>
+  <a href="https://github.com/LookForExcuses/mynotch"><img src="assets/card-mynotch.svg" alt="MyNotch for macOS" width="49%"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/LookForExcuses/zakupki-agent"><img src="assets/card-zakupki.svg" alt="Zakupki Agent" width="99%"></a>
+</p>
+
+### Quick Install (macOS & AI Agents)
+
+Every macOS utility ships as a lightweight universal binary (`arm64` + `x86_64`) with an `AGENTS.md` contract and a single-command installer:
+
+```sh
+# Snowtop v1.1.0: live snow on macOS window roofs & Dock capsule (https://snowtop-chi.vercel.app)
+curl -fsSL https://snowtop-chi.vercel.app/install.sh | sh
+```
 
 ### Engineering Focus
 
-- **Native macOS Craft:** pure SwiftUI and AppKit binaries (~1.5 MB, zero Electron/WebView overhead) integrating directly with `IOKit`, `EventKit`, `SPBluetoothDataType`, and `Carbon HIToolbox`.
-- **Agent-Friendly Software:** designing desktop tools with deterministic local JSON stores, atomic CLI utilities, and `AGENTS.md` contracts so Claude Code, Codex CLI, and Gemini CLI can operate them safely.
-- **Pragmatic Quality:** minimal dependencies, clean domain separation, and automated test suites guarding every release.
+- **Native macOS Craft**: Pure `SwiftUI`, `AppKit`, and `CoreGraphics` binaries (~1.5 MB, zero Electron or WebView overhead) integrating directly with `CGWindowList`, `IOKit`, `EventKit`, `SPBluetoothDataType`, and `Carbon HIToolbox`.
+- **Agent-Friendly Software**: Designing desktop tools with deterministic local JSON stores, atomic CLI utilities, and `AGENTS.md` / `llms.txt` specs so `Claude Code`, `Codex CLI`, and `Gemini CLI` can install, inspect, and operate them reliably.
+- **Applied AI & DevSecOps**: Citation-grounded document analysis agents, Telegram delivery pipelines, and automated test suites shared on **[SYNAPSE // AI & Web3](https://www.youtube.com/@SynapseAIBlog)** and **[@ViceBuilder](https://x.com/ViceBuilder)**.
+
+### Toolbox
+
+`Swift` · `SwiftUI` · `AppKit` · `CoreGraphics` · `Python` · `TypeScript` · `Claude Code` · `Codex CLI` · `Gemini CLI` · `Docker` · `Vercel` · `Cloudflare Workers`

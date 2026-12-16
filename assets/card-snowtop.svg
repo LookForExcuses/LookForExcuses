@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 192" width="580" height="192" role="img" aria-label="Snowtop - Native macOS menu bar snowfall utility">
+  <defs>
+    <linearGradient id="cBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0E14"/>
+      <stop offset="100%" stop-color="#080A0F"/>
+    </linearGradient>
+    <radialGradient id="cGlow" cx="88%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#56C2FF" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#080A0F" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="1" y="1" width="578" height="190" rx="18" fill="url(#cBg)" stroke="#1F2838" stroke-width="1.8"/>
+  <rect x="1" y="1" width="578" height="190" rx="18" fill="url(#cGlow)"/>
+
+  <!-- Icon -->
+  <g transform="translate(26, 26)">
+    <rect x="0" y="0" width="44" height="44" rx="11" fill="#121E31" stroke="#2B3F5C" stroke-width="1.2"/>
+    <rect x="7" y="22" width="30" height="15" rx="3.5" fill="#F1F5F9"/>
+    <circle cx="11.5" cy="26.5" r="1.4" fill="#FF5F57"/>
+    <circle cx="15.5" cy="26.5" r="1.4" fill="#FEBC2E"/>
+    <circle cx="19.5" cy="26.5" r="1.4" fill="#28C840"/>
+    <path d="M7 23 C12 18, 20 20, 26 18 C31 17, 35 19, 37 23 Z" fill="#FFFFFF"/>
+    <line x1="31" y1="11" x2="29" y2="20" stroke="#D49A6A" stroke-width="1.8" stroke-linecap="round"/>
+    <rect x="26.5" y="18" width="5" height="3.8" rx="1" transform="rotate(-14 29 20)" fill="#3898FF"/>
+  </g>
+
+  <!-- Title & Live Badge -->
+  <text x="84" y="47" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', sans-serif" font-size="21" font-weight="700" letter-spacing="-0.4">Snowtop</text>
+  <text x="84" y="66" fill="#64748B" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="12">LookForExcuses/snowtop · v1.1.0</text>
+
+  <rect x="448" y="28" width="106" height="24" rx="12" fill="#0F1D2E" stroke="#244263" stroke-width="1"/>
+  <circle cx="462" cy="40" r="3" fill="#56C2FF"/>
+  <text x="472" y="44" fill="#93C5FD" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="11" font-weight="600">macOS App</text>
+
+  <!-- Description -->
+  <text x="26" y="104" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif" font-size="14.2">
+    <tspan x="26" dy="0">Live snowfall that settles onto open window roofs and wraps</tspan>
+    <tspan x="26" dy="21">around the macOS Dock capsule, with a mini shovel &amp; snowman.</tspan>
+  </text>
+
+  <!-- Footer Tags -->
+  <g transform="translate(26, 152)" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="11.5">
+    <circle cx="5" cy="8" r="4.5" fill="#F05138"/>
+    <text x="16" y="12" fill="#CBD5E1">Swift · AppKit · SwiftUI</text>
+    <text x="202" y="12" fill="#475569">·</text>
+    <text x="216" y="12" fill="#56C2FF">snowtop-chi.vercel.app ↗</text>
+  </g>
+</svg>
