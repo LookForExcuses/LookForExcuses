@@ -1,0 +1,6 @@
+# Глобальный конфиг кнопки Sponsor для всех публичных репозиториев @LookForExcuses
+custom:
+  - "https://t.me/aidevsecopsbot?start=donate"
+  - "https://mynotch.vercel.app/#support"
+  - "https://labsnotes.xyz"
+  - "https://workshop.labsnotes.xyz"
