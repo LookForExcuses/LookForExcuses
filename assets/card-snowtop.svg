@@ -26,7 +26,7 @@
 
   <!-- Title & Live Badge -->
   <text x="84" y="47" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', sans-serif" font-size="21" font-weight="700" letter-spacing="-0.4">Snowtop</text>
-  <text x="84" y="66" fill="#64748B" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="12">LookForExcuses/snowtop · v1.1.0</text>
+  <text x="84" y="66" fill="#64748B" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="12">LookForExcuses/snowtop · v1.4.0</text>
 
   <rect x="448" y="28" width="106" height="24" rx="12" fill="#0F1D2E" stroke="#244263" stroke-width="1"/>
   <circle cx="462" cy="40" r="3" fill="#56C2FF"/>
